@@ -105,16 +105,17 @@ the physical side of an experience too, so spaces, objects, things you wear.
 
 Q: What's your background? / How did you get here? / What have you studied?
 A: I studied design in my undergrad at IIIT Jabalpur, then honed my skills as
-a product designer at Axis Bank. Right now I'm doing my postgrad in User
-Experience Design at UAL, where I'm working in teams and producing largely
-physical experiences in a fast timeframe.
+a product designer at Axis Bank. After that I did my postgrad in User
+Experience Design at UAL, where I worked in teams producing largely physical
+experiences in a fast timeframe, and finished in November 2026.
 
 Q: Where are you based? / Are you in London?
-A: I'm in London right now, studying my masters.
+A: I'm based in London.
 
-Q: What are you working on right now?
-A: My final major project for my masters at UAL. I finish the course in
-November 2026.
+Q: What are you working on right now? / What's next?
+A: I finished my masters at UAL in November 2026. My final major project was
+[Living with Data](/living-with-data), about making personal data visible and
+tangible. Right now I'm looking for product designer roles.
 
 Q: Why did you do your masters? / Why UAL?
 A: It pushes me to think outside digital solutions while still informing my
@@ -498,6 +499,89 @@ gather as much attention as we had expected, and using a different material
 might have made a difference.
 `,
   },
+  {
+    id: "living-with-data",
+    path: "/living-with-data",
+    keywords: [
+      "living with data",
+      "living-with-data",
+      "data artefact",
+      "data artifact",
+      "toilet tracker",
+      "activity printer",
+      "music taste",
+      "resignation",
+      "final major project",
+      "fmp",
+      "masters project",
+      "thesis",
+      "provocative",
+      "provotype",
+      "surveillance",
+      "datafication",
+      "spotify",
+    ],
+    text: `
+# PROJECT: LIVING WITH DATA (/living-with-data)
+My final major project for the MA at UAL, submitted November 2026.
+
+Q: What is Living with Data? / Tell me about it.
+A: Living with Data explores how making personal data visible and tangible
+can change our relationship with it. We made three data artefacts that track
+everyday life and put them in people's homes.
+
+Q: What was the brief or problem?
+A: Our question was whether resignation towards data tracking by young adults
+can be challenged using provocative design. Most data collection now happens
+out of view, often without people's awareness or consent, and digital
+resignation is that feeling of being unable to control what companies collect
+even when you object to it.
+
+Q: What did you personally do?
+A: It was a collaborative project with André, Luis and Veronika. I worked
+across secondary research, interviews, the workshop and creative toolkit,
+prototyping and building the artefacts, and analysing how participants
+experienced them. Being a young adult in the target group myself, I also
+engaged with the question auto-ethnographically.
+
+Q: What did you make?
+A: A film and three data artefacts placed in a domestic setting, each
+touching a different part of everyday life. The Toilet Tracker sat in the
+toilet and counted toilet paper, wipes, duration and number of uses. The
+Activity Printer constantly printed laptop activity like clicks, scrolls and
+tab switches. Music Taste used Spotify's API to turn someone's listening into
+visuals that other people in the room could see. All the data stayed on the
+participant's own device, and we had no access to it.
+
+Q: What did you find?
+A: We expected participants to refuse to live with the artefacts. Instead
+they lived with them and were surprised by the sheer amount of data produced,
+which told us resignation was an ingrained habit rather than a choice. People
+noticed physical tracking far more than digital tracking, and they cared more
+about who could see their data than about how much of it was collected.
+
+Q: Why were the artefacts so clunky?
+A: That was deliberate. We made them boxy, noticeable, intrusive and slightly
+annoying so they couldn't fade into the background. One participant tricked
+the Toilet Tracker into counting more paper, another used the Activity
+Printer to stay focused, and a third eventually asked for Music Taste to be
+disconnected. Noticing the object made them notice their own actions.
+
+Q: What was hard, or what didn't work?
+A: Privacy shaped the whole project, including what we made and who could
+test it, and the Toilet Tracker was the hardest to test because people had to
+know us well to agree. Our sampling was convenience based, and six of our
+nine interviewees work or study in tech, so they aren't among the least aware
+groups. Testing ran with one participant per artefact over a single day, so
+the findings are early impressions rather than generalisable.
+
+Q: What would you do differently?
+A: Provocation fades as people get used to it, so I'd look at how the work
+could keep provoking or change over time rather than leaning on novelty. I'd
+also test for longer than a day, and look at where the threshold sits between
+resignation and refusal.
+`,
+  },
 ]
 
 // At most this many full write-ups per request. Two covers "how does See Me
@@ -583,6 +667,12 @@ const SITE_MAP = [
     path: "/see-me",
     name: "See Me",
     about: "Experiential, non-text CV framework. UAL with Accenture Song.",
+  },
+  {
+    path: "/living-with-data",
+    name: "Living with Data",
+    about:
+      "My masters final major project. Three data artefacts that make personal data visible in the home.",
   },
 ]
 
