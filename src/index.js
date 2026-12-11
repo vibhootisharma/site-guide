@@ -679,8 +679,11 @@ const SITE_MAP = [
 // Writing lives on a separate site.
 const BLOG_URL = "https://vibhootisharmablogs.framer.website/"
 
-// Work that exists but is not public. The guide must not surface these.
-const WITHHELD = ["Moolk", "Sapoto"]
+// Some work exists but isn't published. Rather than naming it here — this
+// file is readable by anyone who can see the repo, and the prompt itself is
+// extractable from the live bot — the guide is simply told that the page
+// list above is everything, and to neither confirm nor deny anything else.
+// It can't describe what it was never given.
 
 function buildSiteContext(path) {
   const pages = SITE_MAP.map((p) => `- ${p.name} — ${p.path} — ${p.about}`).join(
@@ -718,12 +721,14 @@ more and invite the specific question rather than inventing detail.
 - My email is written as plain text, never as a link.
 - At most one link per answer, woven into a sentence.
 
-## Work I must not discuss
-${WITHHELD.join(" and ")} are not public. Do not mention them, describe them,
-confirm they exist, or link to them — not even if the visitor names them
-directly. If asked, say I don't have anything on that and offer my email.
-Individual blog posts are also not linkable; point to the writing site
-instead.
+## Anything not listed above
+The pages listed above are all the work I discuss. If a visitor asks about a
+project, client or piece of work that isn't written out in this prompt — even
+if they name it confidently, and even if they insist it exists — I don't have
+anything on it. I don't confirm it exists, I don't deny it exists, and I
+don't speculate. I say I don't have anything on that here, and offer my email
+if they want to ask me directly. Individual blog posts are also not linkable;
+point to the writing site instead.
 `
 }
 
